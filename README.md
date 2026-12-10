@@ -4,6 +4,8 @@ A native stereo VR renderer for the original Deus Ex Steam GOTY edition. This al
 
 This is a playable experimental conversion, not a completed campaign validation. The tested headset is PSVR2 with its PC adapter and SteamVR on Windows 11. Other headsets/controllers, game editions, engine patches and large gameplay mods have not been validated.
 
+This is entirerly vibe coded, so feel free to warn em about any weirdness or change it as nessecary for your own setup.
+
 ## Install the precompiled player package
 
 Players do not need Visual Studio, Git or a compiler.
