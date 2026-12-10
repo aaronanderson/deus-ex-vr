@@ -1,0 +1,125 @@
+{
+  "controller_type": "playstation_vr2_sense",
+  "name": "Deus Ex VR seated controls",
+  "description": "Head-relative walking and leaning; X cycles belt; Circle toggles crouch; left stick click jumps; right stick click opens controls.",
+  "bindings": {
+    "/actions/gameplay": {
+      "sources": [
+        {
+          "path": "/user/hand/left/input/left_stick",
+          "mode": "joystick",
+          "inputs": {
+            "position": {
+              "output": "/actions/gameplay/in/move"
+            },
+            "click": {
+              "output": "/actions/gameplay/in/jump"
+            }
+          }
+        },
+        {
+          "path": "/user/hand/left/input/l2",
+          "mode": "trigger",
+          "inputs": {
+            "click": {
+              "output": "/actions/gameplay/in/use"
+            }
+          }
+        },
+        {
+          "path": "/user/hand/right/input/r2",
+          "mode": "trigger",
+          "inputs": {
+            "click": {
+              "output": "/actions/gameplay/in/fire"
+            }
+          }
+        },
+        {
+          "path": "/user/hand/left/input/triangle",
+          "mode": "button",
+          "inputs": {
+            "click": {
+              "output": "/actions/gameplay/in/escape"
+            }
+          }
+        },
+        {
+          "path": "/user/hand/left/input/square",
+          "mode": "button",
+          "inputs": {
+            "click": {
+              "output": "/actions/gameplay/in/inventory"
+            }
+          }
+        },
+        {
+          "path": "/user/hand/right/input/cross",
+          "mode": "button",
+          "inputs": {
+            "click": {
+              "output": "/actions/gameplay/in/next_weapon"
+            }
+          }
+        },
+        {
+          "path": "/user/hand/right/input/circle",
+          "mode": "button",
+          "inputs": {
+            "click": {
+              "output": "/actions/gameplay/in/toggle_crouch"
+            }
+          }
+        },
+        {
+          "path": "/user/hand/right/input/right_stick",
+          "mode": "joystick",
+          "inputs": {
+            "click": {
+              "output": "/actions/gameplay/in/action_menu"
+            },
+            "position": {
+              "output": "/actions/gameplay/in/menu_select"
+            }
+          }
+        },
+        {
+          "path": "/user/hand/right/input/r1",
+          "mode": "trigger",
+          "inputs": {
+            "click": {
+              "output": "/actions/gameplay/in/pointer_right"
+            }
+          }
+        },
+        {
+          "path": "/user/hand/left/input/create",
+          "mode": "button",
+          "inputs": {
+            "click": {
+              "output": "/actions/gameplay/in/recenter_left"
+            }
+          }
+        },
+        {
+          "path": "/user/hand/right/input/options",
+          "mode": "button",
+          "inputs": {
+            "click": {
+              "output": "/actions/gameplay/in/recenter_right"
+            }
+          }
+        },
+        {
+          "path": "/user/hand/left/input/l1",
+          "mode": "trigger",
+          "inputs": {
+            "click": {
+              "output": "/actions/gameplay/in/pointer_left"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

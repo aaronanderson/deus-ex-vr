@@ -1,0 +1,30 @@
+/external/
+/research/
+/build/
+/logs/
+*.obj
+*.pdb
+*.log
+*.lnk
+# Local hardware/configuration record; keep out of public source exports.
+/vr-baseline.json
+
+/dist/
+# Saves remain local even if placed outside build/.
+[Ss]ave/
+[Ss]aves/
+*.dxs
+*.usa
+/installer/DeusExVR/
+
+*.dmp
+
+# Source repositories must not contain compiled binaries or proprietary game assets.
+*.dll
+*.exe
+*.lib
+*.u
+*.dx
+*.utx
+*.uax
+*.umx

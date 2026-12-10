@@ -1,0 +1,47 @@
+DEUS EX VR - PSVR2 SENSE CONTROLS
+
+LEFT CONTROLLER
+Left stick: Walk relative to where your head is facing.
+Left stick click (L3): Jump. Press the stick inward.
+Triangle: Escape; cancel the control selector.
+Square: Open inventory.
+L2 trigger: Use / interact (native right-click).
+L1 grip, tap: Select the left controller as the active pointer.
+Create button: Recenter.
+
+RIGHT CONTROLLER
+X / Cross: Cycle forward through belt items, including weapons, keys and tools.
+Circle: Toggle crouch on or off.
+Right stick click (R3): Open the control selector; click again to confirm.
+Right stick while selector is open: Up/down browse; left/right change page.
+R2 trigger: Fire; confirm in the selector; click native menus with the active pointer.
+R1 grip, tap: Select the right controller as the active pointer.
+Options button: Recenter.
+
+POINTING
+Tap either grip to choose that controller. You do not need to keep holding it.
+Tap the other grip to switch hands.
+Choose "Use mouse aiming" in the selector to leave controller pointing without snapping the view.
+In native menus, R2 clicks with either pointer; L2 can also click when the left pointer is selected.
+
+CONTROL SELECTOR
+Right stick click opens it.
+Up/down: Browse actions. Left/right: Move one page.
+Stick click or R2: Activate selected action.
+Triangle: Cancel.
+Actions include reload, put away, scope, ammo switching, objectives, skills, augmentations,
+augmentation slots 0-9, deactivate all augmentations, laser, quick save, inventory and main menu.
+The selector does not pause the game.
+
+HEAD / SYSTEM / KEYBOARD
+Turn or lean your head: Look and move your view naturally.
+Lean or tilt sideways: Native side lean when the game allows it.
+PS buttons: SteamVR dashboard.
+Home key: Recenter.
+F2: Objectives. F3-F12: Native augmentation slots 0-9.
+
+CUSTOMIZATION
+VR buttons: SteamVR controller binding editor.
+Keyboard/mouse: The game's Controls menu; System/VRUser.ini.
+Menu actions and lean settings: System/DeusExVR-controls.ini.
+Full command reference: docs/commands.md (COMMANDS.md in the player ZIP).

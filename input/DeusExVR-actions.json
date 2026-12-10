@@ -1,0 +1,106 @@
+{
+  "action_sets": [
+    {
+      "name": "/actions/gameplay",
+      "usage": "single"
+    }
+  ],
+  "actions": [
+    {
+      "name": "/actions/gameplay/in/move",
+      "type": "vector2",
+      "requirement": "suggested"
+    },
+    {
+      "name": "/actions/gameplay/in/use",
+      "type": "boolean",
+      "requirement": "suggested"
+    },
+    {
+      "name": "/actions/gameplay/in/fire",
+      "type": "boolean",
+      "requirement": "suggested"
+    },
+    {
+      "name": "/actions/gameplay/in/escape",
+      "type": "boolean",
+      "requirement": "suggested"
+    },
+    {
+      "name": "/actions/gameplay/in/inventory",
+      "type": "boolean",
+      "requirement": "suggested"
+    },
+    {
+      "name": "/actions/gameplay/in/next_weapon",
+      "type": "boolean",
+      "requirement": "suggested"
+    },
+    {
+      "name": "/actions/gameplay/in/toggle_crouch",
+      "type": "boolean",
+      "requirement": "suggested"
+    },
+    {
+      "name": "/actions/gameplay/in/recenter_left",
+      "type": "boolean",
+      "requirement": "suggested"
+    },
+    {
+      "name": "/actions/gameplay/in/recenter_right",
+      "type": "boolean",
+      "requirement": "suggested"
+    },
+    {
+      "name": "/actions/gameplay/in/jump",
+      "type": "boolean",
+      "requirement": "suggested"
+    },
+    {
+      "name": "/actions/gameplay/in/pointer_left",
+      "type": "boolean",
+      "requirement": "suggested"
+    },
+    {
+      "name": "/actions/gameplay/in/pointer_right",
+      "type": "boolean",
+      "requirement": "suggested"
+    },
+    {
+      "name": "/actions/gameplay/in/action_menu",
+      "type": "boolean",
+      "requirement": "suggested"
+    },
+    {
+      "name": "/actions/gameplay/in/menu_select",
+      "type": "vector2",
+      "requirement": "suggested"
+    }
+  ],
+  "default_bindings": [
+    {
+      "controller_type": "playstation_vr2_sense",
+      "binding_url": "DeusExVR-bindings-psvr2.json"
+    }
+  ],
+  "localization": [
+    {
+      "language_tag": "en_US",
+      "/actions/gameplay": "Deus Ex seated VR",
+      "/actions/gameplay/in/move": "Head-relative movement",
+      "/actions/gameplay/in/use": "Use",
+      "/actions/gameplay/in/fire": "Fire",
+      "/actions/gameplay/in/escape": "Escape",
+      "/actions/gameplay/in/inventory": "Inventory",
+      "/actions/gameplay/in/next_weapon": "Next belt item",
+      "/actions/gameplay/in/recenter_left": "Recenter Left",
+      "/actions/gameplay/in/recenter_right": "Recenter Right",
+      "/actions/gameplay/in/jump": "Jump",
+      "/actions/gameplay/in/pointer_left": "Pointer Left",
+      "/actions/gameplay/in/pointer_right": "Pointer Right",
+      "/actions/gameplay/in/toggle_crouch": "Toggle crouch",
+      "/actions/gameplay/in/action_menu": "Control selector",
+      "/actions/gameplay/in/menu_select": "Browse control selector"
+    }
+  ]
+}

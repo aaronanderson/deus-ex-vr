@@ -1,0 +1,21 @@
+#pragma once
+#define WIN32_LEAN_AND_MEAN
+#define NOMINMAX
+#include <windows.h>
+#include <cmath>
+#include <cstdio>
+#include <vector>
+#include <string>
+#include <array>
+#include <cstdint>
+#include <unordered_map>
+#include <stdexcept>
+#include <algorithm>
+#include "../openvr_abi.h"
+#pragma pack(push,4)
+#define DLL_IMPORT __declspec(dllimport)
+#include "Core.h"
+#include "Engine.h"
+#include "RenderPrivate.h"
+#include "UnRenDev.h"
+#pragma pack(pop)
